@@ -1,0 +1,22 @@
+version: '3'
+services:
+  product:
+    build: ./services/product
+    ports:
+      - "5001:5001"
+  order:
+    build: ./services/order
+    ports:
+      - "5002:5002"
+  user:
+    build: ./services/user
+    ports:
+      - "5003:5003"
+  payment:
+    build: ./services/payment
+    ports:
+      - "5004:5004"
+  notification:
+    build: ./services/notification
+    ports:
+      - "5005:5005"
