@@ -1,1 +1,0 @@
-print('Order service running')
